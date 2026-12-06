@@ -1,9 +1,6 @@
 {
   "songs": [
-    { "id": "s-chokh-tor-ghatok", "title": "Chokh Tor Ghatok", "cover": "" },
-    { "id": "s-underground-cypher", "title": "UNDERGROUND CYPHER", "cover": "" }
+    { "id": "s-restart-asmo-abdullah", "title": "Restart", "cover": "" }
   ],
-  "beats": [
-    { "id": "b-midnight-dhaka", "title": "Midnight Dhaka", "bpm": 140, "key": "F minor", "cover": "" }
-  ]
+  "beats": []
 }
