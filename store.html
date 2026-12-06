@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Store | ASMO ABDULLAH: Songs &amp; Beat Licenses</title>
+<meta name="description" content="Unlock ASMO ABDULLAH songs for $1 and license beats for $50. Pay with USDT or USDC.">
+<link rel="stylesheet" href="store.css">
+</head>
+<body>
+<header class="top"><a class="brand" href="./">ASMO ABDULLAH</a><nav><a href="./">Home</a><a href="#songs">Songs</a><a href="#beats">Beats</a><a href="#mine">My purchases</a></nav></header>
+<main>
+  <section class="hero"><p class="eyebrow">OFFICIAL STORE</p><h1>Songs &amp; Beat Licenses</h1>
+  <p class="sub">Pay with <b>USDT / USDC</b>. Unlock a song for <b id="pSong">$1</b>, or license a beat for <b id="pBeat">$50</b>. No account needed.</p></section>
+
+  <section id="songs"><h2>Songs <small>full track, stream only</small></h2><div class="grid" id="songGrid"></div></section>
+  <section id="beats"><h2>Beats <small>non-exclusive license + download</small></h2><div class="grid" id="beatGrid"></div>
+    <details class="terms"><summary>License terms</summary><ol id="terms"></ol></details></section>
+
+  <section id="mine"><h2>My purchases</h2><div id="mineList" class="mine"></div>
+    <form id="restore" class="restore"><input name="o" placeholder="Order ID" autocomplete="off"><input name="k" placeholder="Access key" autocomplete="off"><button class="btn ghost">Restore</button></form></section>
+
+  <section id="verify"><h2>Verify a license</h2><form id="lic" class="restore"><input name="l" placeholder="AA-XXX-XXX-2026" autocomplete="off"><button class="btn ghost">Check</button></form><p id="licOut" class="note"></p></section>
+</main>
+<footer>© <span id="yr"></span> ASMO ABDULLAH · Payments are final (blockchain). Questions: asmoabdullahofficial@gmail.com</footer>
+
+<dialog id="dlg"><div class="dlg-h"><h3 id="dTitle"></h3><button class="btn ghost" id="dX">Close</button></div><div id="dBody"></div></dialog>
+<script src="store.js"></script>
+</body>
+</html>
