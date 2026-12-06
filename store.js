@@ -1,5 +1,5 @@
 /* ASMO ABDULLAH store front-end. Edit API below after you deploy the Worker. */
-const API = 'https://asmo-store.YOUR-SUBDOMAIN.workers.dev';
+const API = 'https://asmo-store.abusaidomantel.workers.dev';
 
 const $ = (s, r = document) => r.querySelector(s);
 const el = (t, a = {}, k = []) => { const n = document.createElement(t); for (const x in a) x === 'text' ? n.textContent = a[x] : n.setAttribute(x, a[x]); k.forEach((c) => n.appendChild(c)); return n; };
