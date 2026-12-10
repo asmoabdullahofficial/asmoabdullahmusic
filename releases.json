@@ -1,6 +1,14 @@
 {
-  "updated": "2026-12-09T11:34:34.432Z",
+  "updated": "2026-12-10T03:12:58.624Z",
   "apple": [
+    {
+      "id": "6845108332",
+      "name": "MANSHER MAT - মানুষের কথা",
+      "type": "Single",
+      "date": "2026-12-09",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/52/13/4f/52134f27-6e7c-b203-03e4-2a3fd6c6b624/artwork.jpg/600x600bb.jpg",
+      "url": "https://music.apple.com/om/album/mansher-mat-%E0%A6%AE-%E0%A6%A8-%E0%A6%B7-%E0%A6%B0-%E0%A6%95%E0%A6%A5-single/6845108332"
+    },
     {
       "id": "6841182964",
       "name": "UNDERGROUND CYPHER",
