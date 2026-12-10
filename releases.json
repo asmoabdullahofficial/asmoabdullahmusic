@@ -1,13 +1,13 @@
 {
-  "updated": "2026-12-10T03:12:58.624Z",
+  "updated": "2026-12-10T22:56:14.002Z",
   "apple": [
     {
       "id": "6845108332",
-      "name": "MANSHER MAT - মানুষের কথা",
+      "name": "MANSHOR MAT - মানুষের কথা",
       "type": "Single",
       "date": "2026-12-09",
       "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/52/13/4f/52134f27-6e7c-b203-03e4-2a3fd6c6b624/artwork.jpg/600x600bb.jpg",
-      "url": "https://music.apple.com/om/album/mansher-mat-%E0%A6%AE-%E0%A6%A8-%E0%A6%B7-%E0%A6%B0-%E0%A6%95%E0%A6%A5-single/6845108332"
+      "url": "https://music.apple.com/om/album/manshor-mat-%E0%A6%AE-%E0%A6%A8-%E0%A6%B7-%E0%A6%B0-%E0%A6%95%E0%A6%A5-single/6845108332"
     },
     {
       "id": "6841182964",
@@ -250,30 +250,6 @@
       "url": "https://music.apple.com/om/album/midnight-single/1860339287"
     },
     {
-      "id": "1860483516",
-      "name": "CHALLENGE",
-      "type": "Single",
-      "date": "2025-12-10",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/69/87/18/69871857-f8ba-4977-69e0-63995174270c/artwork.jpg/600x600bb.jpg",
-      "url": "https://music.apple.com/om/album/challenge-single/1860483516"
-    },
-    {
-      "id": "1860399651",
-      "name": "JOKER",
-      "type": "Single",
-      "date": "2025-12-10",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/13/a5/b2/13a5b2d8-3207-c330-2d71-e0d9ddb09e5e/artwork.jpg/600x600bb.jpg",
-      "url": "https://music.apple.com/om/album/joker-single/1860399651"
-    },
-    {
-      "id": "1860493600",
-      "name": "ROCKSTAR",
-      "type": "Single",
-      "date": "2025-12-10",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/81/d4/c6/81d4c6de-2619-dc44-b1f8-faf3a55d97ed/artwork.jpg/600x600bb.jpg",
-      "url": "https://music.apple.com/om/album/rockstar-single/1860493600"
-    },
-    {
       "id": "1861862193",
       "name": "আমি কারে কইতাম (with ASMO ABDULLAH)",
       "type": "EP",
@@ -299,6 +275,14 @@
       "type": "Release",
       "year": "2025",
       "cover": "https://yt3.googleusercontent.com/comX3w1k9glcAeG8HIZZEfxi6j1cO8GbDLlqdWuHbVyrWqS-_XRLnvknk0NKAyJzC_EK_ayWFqq6oSig=w600-h600-l90-rj"
+    },
+    {
+      "browseId": "MPREb_RDx5fHYmsXv",
+      "playlist": "OLAK5uy_kqTzhiTWPPZaNpbVCR2QwiOvyVqjDLDfU",
+      "name": "MANSHOR MAT - মানুষের কথা",
+      "type": "Single",
+      "year": "2026",
+      "cover": "https://yt3.googleusercontent.com/0levCFEixc4m3DcfFyitIZw4VS_CQGQo3oDmimIy2d4bRHUqJdcT0klbIRVs66tSHiK4m8x2RjLLi8s=w600-h600-l90-rj"
     },
     {
       "browseId": "MPREb_gbja7SzATXd",
@@ -533,30 +517,6 @@
       "cover": "https://yt3.googleusercontent.com/pODytz4iw-KwJAknyN6AbvX2HcaTYo5FgahKSsMeBCWYmUTP_wtkhZaiG_s-VN4cYIeBTFwO2r_I_JgX=w600-h600-l90-rj"
     },
     {
-      "browseId": "MPREb_Kxl2shB0wDM",
-      "playlist": "OLAK5uy_kBLVOuGexogTDnKeKGUnV2-IlsU6IsTNY",
-      "name": "CHALLENGE",
-      "type": "Single",
-      "year": "2025",
-      "cover": "https://yt3.googleusercontent.com/PKKb3X7-NIBi47rIqjDia_BZ0XFf4IKpfQzYvy7fO_6nW8QiGDJAAden_dgxNiyF8T1I4-kdbt0xiQTZtg=w600-h600-l90-rj"
-    },
-    {
-      "browseId": "MPREb_FeADLpfxGVo",
-      "playlist": "OLAK5uy_n2y-vzW3i-oADLiVj5i2-WR36KhNGxHe0",
-      "name": "ROCKSTAR",
-      "type": "Single",
-      "year": "2025",
-      "cover": "https://yt3.googleusercontent.com/uwDjH-0bSOmSD5Z0wtEtf9UNBFFy3GBrBTpgswjw3UnyhbRcXbNKcZ5-hItJCqYXwJJyw28mydfe6Mbg=w600-h600-l90-rj"
-    },
-    {
-      "browseId": "MPREb_CdQUvnu7NLv",
-      "playlist": "OLAK5uy_meLubtnMM-uMFcMgz5_EedgWHpcRWB9S4",
-      "name": "JOKER",
-      "type": "Single",
-      "year": "2025",
-      "cover": "https://yt3.googleusercontent.com/in3dgMzqZWwi-9XJrpxO-bqQEqVST3VoPD1bRZZKa7N6IhIhY33T081psDGaeKQFOACpvjojth25Cws=w600-h600-l90-rj"
-    },
-    {
       "browseId": "MPREb_3bX2EvemBw6",
       "playlist": "OLAK5uy_mhJ7d9YfHoWOCxpImNWciwEypMsxqhRco",
       "name": "9 to 5",
@@ -582,6 +542,13 @@
     }
   ],
   "youtube": [
+    {
+      "id": "ztUNvArGJMg",
+      "title": "MANSHOR MAT | ASMO ABDULLAH | SYLHETI UK DRILL | Official Music Video",
+      "date": "2026-12-10",
+      "thumb": "https://i.ytimg.com/vi/ztUNvArGJMg/hqdefault.jpg",
+      "short": false
+    },
     {
       "id": "WO3EZPhZIVU",
       "title": "UNDERGROUND CYPHER - ASMO ABDULLAH | Bangla/Sylheti Rap (Boom Bap x Trap) | Official Music Video",
