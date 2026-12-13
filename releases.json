@@ -1,6 +1,14 @@
 {
-  "updated": "2026-12-10T22:56:14.002Z",
+  "updated": "2026-12-13T21:47:58.348Z",
   "apple": [
+    {
+      "id": "6846795171",
+      "name": "KAATIL - কাতিল",
+      "type": "Single",
+      "date": "2026-12-13",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f8/60/f7/f860f79a-280d-30ff-9afc-9e9e9e280994/artwork.jpg/600x600bb.jpg",
+      "url": "https://music.apple.com/om/album/kaatil-%E0%A6%95-%E0%A6%A4-%E0%A6%B2-single/6846795171"
+    },
     {
       "id": "6845108332",
       "name": "MANSHOR MAT - মানুষের কথা",
@@ -542,6 +550,13 @@
     }
   ],
   "youtube": [
+    {
+      "id": "9Qm9TvjO1UA",
+      "title": "KAATIL (কাতিল) | ASMO ABDULLAH | Official Lyric Video",
+      "date": "2026-12-13",
+      "thumb": "https://i.ytimg.com/vi/9Qm9TvjO1UA/hqdefault.jpg",
+      "short": false
+    },
     {
       "id": "ztUNvArGJMg",
       "title": "MANSHOR MAT | ASMO ABDULLAH | SYLHETI UK DRILL | Official Music Video",
