@@ -1,6 +1,14 @@
 {
-  "updated": "2026-12-25T23:00:33.640Z",
+  "updated": "2026-12-26T21:56:58.989Z",
   "apple": [
+    {
+      "id": "6852479525",
+      "name": "SHOPNER THIKANA - স্বপ্নের ঠিকানা",
+      "type": "Single",
+      "date": "2026-12-26",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/49/40/e3/4940e318-2df1-9707-b8a5-6b93333cfd4e/artwork.jpg/600x600bb.jpg",
+      "url": "https://music.apple.com/om/album/shopner-thikana-%E0%A6%B8-%E0%A6%AC%E0%A6%AA-%E0%A6%A8-%E0%A6%B0-%E0%A6%A0-%E0%A6%95-%E0%A6%A8-single/6852479525"
+    },
     {
       "id": "6850520318",
       "name": "HEIN TANHA",
@@ -574,6 +582,20 @@
     }
   ],
   "youtube": [
+    {
+      "id": "SVVRX_Rv4cE",
+      "title": "স্বপ্নের ঠিকানা | Shopner Thikana | ASMO ABDULLAH | Bangla Rap Song 2026 (Official Lyric Video)",
+      "date": "2026-12-26",
+      "thumb": "https://i.ytimg.com/vi/SVVRX_Rv4cE/hqdefault.jpg",
+      "short": false
+    },
+    {
+      "id": "7PFPvgHV67s",
+      "title": "Hein Tanha (हैं तन्हा) | ASMO ABDULLAH | Official Lyrical Video",
+      "date": "2026-12-26",
+      "thumb": "https://i.ytimg.com/vi/7PFPvgHV67s/hqdefault.jpg",
+      "short": false
+    },
     {
       "id": "9Qm9TvjO1UA",
       "title": "KAATIL (কাতিল) | ASMO ABDULLAH | Official Lyric Video",
